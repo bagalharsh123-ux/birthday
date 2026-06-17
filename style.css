@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #ff758c,
+        #ff7eb3
+    );
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 50px;
+}
+
+#countdown {
+    font-size: 30px;
+    margin: 20px;
+}
+
+.timeline {
+    max-width: 800px;
+    margin: auto;
+}
+
+.card {
+    background: rgba(255,255,255,0.2);
+    padding: 20px;
+    margin: 15px;
+    border-radius: 15px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.polaroid {
+    background: white;
+    width: 250px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.polaroid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.polaroid p {
+    color: black;
+}
+
+.special-btn {
+    margin: 20px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+#reasons,
+#letter {
+    display: none;
+    max-width: 700px;
+    margin: auto;
+    padding: 20px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 15px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -20px;
+    font-size: 25px;
+    animation: float 8s linear infinite;
+}
+
+@keyframes float {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateY(-110vh);
+        opacity: 0;
+    }
+}
